@@ -1,6 +1,6 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<meta name="description" content="Academic profile of Dr. Truc (Steve) T. T. Phan"><title>Dr. Truc (Steve) T. T. Phan | Academic Profile</title><link rel="stylesheet" href="styles.css"><style>
+<meta name="description" content="Academic profile of Dr. Truc (Steve) T. T. Phan"><title>Dr. Truc (Steve) T. T. Phan | Academic Profile</title><link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="styles.css"><style>
 .photo-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px;margin-top:24px}
 .photo-grid figure{margin:0;border-radius:12px;overflow:hidden;background:#fff;box-shadow:0 2px 10px rgba(0,0,0,.08)}
 .photo-grid img{width:100%;height:200px;object-fit:cover;display:block}
@@ -14,11 +14,137 @@
 .portrait-img{width:100%;max-width:340px;border-radius:16px;object-fit:cover}
 .sdg{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}
 .sdg span{padding:6px 12px;border-radius:999px;background:#e8f1fb;font-weight:600}
+</style><style id="bigger-fonts">
+:root{--muted:#4f606d}
+body{font:18px/1.75 Inter,system-ui,sans-serif}
+small{font-size:14px}
+nav a{font-size:16px}
+.brand{font-size:17px}
+button{font-size:16px}
+.eyebrow{font-size:14px}
+.hero h2{font-size:26px}
+.lead{font:25px/1.6 Georgia,serif}
+.btn{font-size:17px;padding:14px 26px}
+.stats b{font-size:32px}.stats span{font-size:16px}
+.facts b{font-size:18px}.facts span{font-size:16px}
+.cards h3,.pubs h3{font-size:24px}
+.cards p,.pubs p{font-size:17px}
+.tags span{font-size:15px;padding:7px 14px}
+.contact b{font-size:18px}
+.member b{font-size:18px}.member small{font-size:14px}
+.photo-grid figcaption{font-size:16px}
+footer{font-size:15px}
+.section p{max-width:75ch}
+html{-webkit-text-size-adjust:100%;text-size-adjust:100%}
+@media(max-width:800px){
+body{font-size:19px;line-height:1.7}
+nav{gap:10px 16px}nav a{font-size:17px;padding:4px 0}
+.brand{font-size:16px}
+.hero h1{font-size:clamp(36px,10vw,52px);line-height:1.1}
+.hero h2{font-size:24px}.lead{font-size:22px}
+.eyebrow,small{font-size:15px}
+.cards h3,.pubs h3{font-size:24px}
+.cards p,.pubs p,.section p{font-size:18px}
+.stats b{font-size:30px}.stats span{font-size:17px}
+.facts b{font-size:19px}.facts span{font-size:17px}
+.contact b{font-size:19px}
+.btn{font-size:18px;display:inline-block}
+.member b{font-size:19px}.member small{font-size:15px}
+.photo-grid figcaption{font-size:17px}
+footer{font-size:16px}
+}
+
+.chips{display:flex;gap:10px;flex-wrap:wrap;margin:22px 0}
+.chips button{border:1px solid #9bb0bd;background:#fff;border-radius:999px;padding:9px 18px;font-size:16px;cursor:pointer}
+.chips button.on{background:#12304a;color:#fff;border-color:#12304a}
+.news-list{display:grid;grid-template-columns:repeat(auto-fit,minmax(290px,1fr));gap:20px}
+.news-item{background:#fff;border-radius:14px;overflow:hidden;box-shadow:0 2px 12px rgba(0,0,0,.08)}
+.news-item img{width:100%;height:190px;object-fit:cover;display:block}
+.news-item div{padding:16px 18px}
+.news-item small{display:block;font-weight:700;letter-spacing:.04em;color:#2f7a74}
+.news-item h3{font-size:21px;line-height:1.3;margin:6px 0 8px}
+.news-item p{font-size:17px;margin:0}
+
+.news-item.wide{grid-column:1/-1}
+.news-item.wide>img{height:320px;object-position:center 30%}
+.news-item .tagrow{display:flex;gap:8px;flex-wrap:wrap;margin-top:12px}
+.news-item .tagrow span{background:#e8f1fb;border-radius:999px;padding:4px 12px;font-size:15px}
+.news-item .gal{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:10px;padding:0 18px 18px}
+.news-item .gal img{height:150px;border-radius:8px}
+.news-item.hide{display:none}
+
+/* ===== Green academic theme ===== */
+:root{--navy:#063f31;--teal:#00775f;--ink:#1d2b27;--muted:#4d5f59;--line:#dbe5e1;--tint:#f0f5f3}
+body{font-family:Inter,system-ui,sans-serif}
+header{padding:14px 5%;border-bottom:1px solid #cfd8d4}
+.brand{font-size:24px;font-weight:800;letter-spacing:0;color:#111}
+header nav{gap:30px;justify-content:center}
+header nav a{font-size:17px;font-weight:600;color:#111}
+header nav a:hover{color:var(--teal)}
+.hero{position:relative;overflow:hidden;background:#004b3b;color:#fff;padding:90px 8%;grid-template-columns:.8fr 1.4fr;gap:6%;align-items:start}
+.hero::before{content:"";position:absolute;inset:0;background:#003427;clip-path:polygon(0 0,100% 0,100% 30%,62% 46%,32% 28%,0 52%)}
+.hero::after{content:"";position:absolute;inset:0;background:#006a55;opacity:.55;clip-path:polygon(0 72%,34% 62%,66% 82%,100% 58%,100% 100%,0 100%)}
+.hero>*{position:relative;z-index:1;text-shadow:0 1px 4px rgba(0,0,0,.45)}
+.who{text-align:center}
+.avatar{width:200px;height:200px;border-radius:50%;object-fit:cover;border:4px solid #0a2a22;box-shadow:0 4px 18px rgba(0,0,0,.4)}
+.who h1{font:800 26px/1.25 Inter,sans-serif;color:#fff;margin:18px 0 4px}
+.native{font-size:24px;font-weight:700;letter-spacing:.06em;margin:0;color:#fff}
+.role{font-size:21px;font-weight:700;margin:12px 0 2px;color:#fff}
+.org{font-size:18px;margin:0;color:#e4f0ec}
+.social{display:flex;justify-content:center;gap:12px;margin-top:18px}
+.social a{width:44px;height:44px;border-radius:50%;border:2px solid #fff;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:16px;text-shadow:none}
+.social a:hover{background:#fff;color:var(--navy)}
+.about h2{font:800 34px/1.2 Inter,sans-serif;color:#fff;margin:0 0 18px}
+.about>p{font-size:20px;line-height:1.7;color:#eef6f3;max-width:760px}
+.cvbtn{display:inline-block;margin:6px 0 30px;padding:13px 24px;border-radius:8px;border:1px solid rgba(255,255,255,.4);background:rgba(15,25,35,.65);color:#fff;font-weight:600;font-size:18px;text-shadow:none}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:34px}
+.about h3{font:800 24px Inter,sans-serif;color:#e1ede9;margin:0 0 10px}
+.about ul{margin:0;padding-left:22px;font-size:19px;line-height:1.9;color:#eef6f3}
+.edu b{display:block;font-size:19px;font-weight:600;color:#eef6f3}
+.edu span{font-size:17px;color:#cfe3dc}
+.stats{background:#063f31}
+.stats b,.labmark{font-family:Inter,sans-serif;font-weight:800}
+.dark{background:#063f31}
+.section h2,.cards h3,.pubs h3{font-family:Inter,sans-serif;font-weight:800;color:#063f31}
+.cards h3,.pubs h3{font-weight:700}
+.cards i{color:#00775f;font-family:Inter,sans-serif;font-weight:800}
+.btn{background:#063f31}
+.cards article{border-radius:12px}
+@media(max-width:800px){
+.hero{grid-template-columns:1fr;padding:60px 7%}
+.two{grid-template-columns:1fr}
+header nav{justify-content:flex-start}
+.about>p{font-size:19px}
+.about ul,.edu b{font-size:19px}
+}
 </style></head>
 <body>
-<header><a class="brand" href="#home">TRUC (STEVE) PHAN <small>· ACADEMIC PROFILE</small></a><nav><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#sinlab">SIN Lab</a><a href="#projects">Projects</a><a href="#team">Team</a><a href="#contact">Contact</a></nav><button id="lang">VI</button></header>
+<header><a class="brand" href="#home">Truc (Steve) Phan</a><nav><a href="#about">About</a><a href="#research">Research</a><a href="#publications">Publications</a><a href="#sinlab">SIN Lab</a><a href="#projects">Projects</a><a href="#team">Team</a><a href="#news">News</a><a href="#contact">Contact</a></nav><button id="lang">VI</button></header>
 <main>
-<section class="hero" id="home"><div><p class="eyebrow" data-en="ACADEMIC · RESEARCH · COLLABORATION" data-vi="HỌC THUẬT · NGHIÊN CỨU · KẾT NỐI">ACADEMIC · RESEARCH · COLLABORATION</p><h1>Dr. Truc (Steve) T. T. Phan</h1><h2 data-en="Lecturer · Head of SIN Lab" data-vi="Giảng viên · Trưởng SIN Lab">Lecturer · Head of SIN Lab</h2><p class="muted">Mientrung University of Civil Engineering (MUCE), Vietnam</p><p class="lead" data-en="Working toward safer and more sustainable infrastructure through geotechnical engineering, research, and international collaboration." data-vi="Hướng đến hạ tầng an toàn và bền vững thông qua kỹ thuật địa kỹ thuật, nghiên cứu và hợp tác quốc tế.">Working toward safer and more sustainable infrastructure through geotechnical engineering, research, and international collaboration.</p><a class="btn" href="#research">Explore research</a> <a class="btn outline" href="#contact">Get in touch</a></div><img src="team-truc.jpg" alt="Dr. Truc Phan" style="width:100%;max-width:340px;border-radius:16px;object-fit:cover"></section>
+<section class="hero" id="home">
+ <aside class="who">
+  <img class="avatar" src="team-truc.jpg" alt="Dr. Truc Phan">
+  <h1>Dr. Truc (Steve) T. T. Phan</h1>
+  <p class="native">Phan Trần Thanh Trúc</p>
+  <p class="role" data-en="Lecturer · Head of SIN Lab" data-vi="Giảng viên · Trưởng SIN Lab">Lecturer · Head of SIN Lab</p>
+  <p class="org">Mientrung University of Civil Engineering (MUCE), Vietnam</p>
+  <nav class="social" aria-label="Profiles">
+   <a href="mailto:phantranthanhtruc@muce.edu.vn" title="Email">@</a>
+   <a href="https://www.researchgate.net/profile/Truc-Phan-14" target="_blank" rel="noopener" title="ResearchGate">RG</a>
+   <a href="https://orcid.org/0000-0001-6458-6192" target="_blank" rel="noopener" title="ORCID">iD</a>
+   <a href="https://www.linkedin.com/" target="_blank" rel="noopener" title="LinkedIn">in</a>
+  </nav>
+ </aside>
+ <div class="about">
+  <h2 data-en="About Me" data-vi="Giới thiệu">About Me</h2>
+  <p data-en="Truc (Steve) Phan is a lecturer in geotechnical and civil engineering at MUCE and Head of the Sustainable Infrastructure and Natural Disaster Research Lab (SIN Lab). His work covers ground improvement with geosynthetics, slope stabilization, AI in civil engineering and carbon solutions, with international collaboration between Vietnam and Taiwan." data-vi="Phan Trần Thanh Trúc là giảng viên địa kỹ thuật và xây dựng tại MUCE, đồng thời là Trưởng SIN Lab. Các hướng nghiên cứu gồm gia cố nền bằng vật liệu địa tổng hợp, ổn định mái dốc, AI trong xây dựng và giải pháp carbon, cùng hợp tác quốc tế Việt Nam – Đài Loan.">Truc (Steve) Phan is a lecturer in geotechnical and civil engineering at MUCE and Head of the Sustainable Infrastructure and Natural Disaster Research Lab (SIN Lab). His work covers ground improvement with geosynthetics, slope stabilization, AI in civil engineering and carbon solutions, with international collaboration between Vietnam and Taiwan.</p>
+  <a class="cvbtn" href="cv.pdf" target="_blank" rel="noopener">⬇ Download CV</a>
+  <div class="two">
+   <div><h3>Interests</h3><ul><li>Ground improvement &amp; geosynthetics</li><li>Slope stabilization &amp; disaster mitigation</li><li>AI in civil engineering</li><li>Carbon solutions &amp; STEM education</li></ul></div>
+   <div><h3>Education</h3><p class="edu"><b>Ph.D. Geotechnical Engineering</b><span>National Taipei University of Technology, Taiwan</span></p></div>
+  </div>
+ </div>
+</section>
 <section class="stats"><div><b>2013</b><span>Joined MUCE</span></div><div><b>SIN Lab</b><span>Sustainable infrastructure research</span></div><div><b>Vietnam ↔ Taiwan</b><span>Academic and industry connections</span></div></section>
 <section class="section split" id="about"><div><p class="eyebrow">PROFILE</p><h2 data-en="About me" data-vi="Giới thiệu">About me</h2></div><div><p data-en="I am a lecturer in geotechnical and civil engineering at Mientrung University of Civil Engineering (MUCE), Vietnam, and Head of the Sustainable Infrastructure and Natural Disaster Research Lab (SIN Lab). My academic interests include ground improvement with geosynthetics, natural disaster mitigation, AI applications in civil engineering, carbon solutions, and STEM education." data-vi="Tôi là giảng viên lĩnh vực địa kỹ thuật và xây dựng tại Trường Đại học Xây dựng Miền Trung (MUCE), Việt Nam, đồng thời là Trưởng Phòng thí nghiệm Nghiên cứu Hạ tầng Bền vững và Thiên tai (SIN Lab). Các hướng quan tâm gồm gia cố nền đất bằng vật liệu địa tổng hợp, giảm thiểu thiên tai, ứng dụng AI trong kỹ thuật xây dựng, giải pháp carbon và giáo dục STEM.">I am a lecturer in geotechnical and civil engineering at Mientrung University of Civil Engineering (MUCE), Vietnam, and Head of the Sustainable Infrastructure and Natural Disaster Research Lab (SIN Lab). My academic interests include ground improvement with geosynthetics, natural disaster mitigation, AI applications in civil engineering, carbon solutions, and STEM education.</p><div class="facts"><div><small>EDUCATION</small><b>Ph.D. in Geotechnical Engineering</b><span>National Taipei University of Technology, Taiwan</span></div><div><small>PROFESSIONAL MEMBERSHIPS</small><b>VSSMGE · IGS</b></div><div><small>POSITION</small><b>Lecturer and Head of SIN Lab</b><span>MUCE, Vietnam</span></div></div></div></section>
 <section class="section shaded" id="research"><p class="eyebrow">WHAT I WORK ON</p><h2>Research interests</h2><p class="muted">Interdisciplinary research connecting geotechnical engineering, environmental resilience, and emerging technologies.</p><div class="cards">
@@ -124,6 +250,34 @@
   <div class="member"><img src="team-tan.jpg" alt="Nguyen Van Tan"><b>Nguyen Van Tan</b><small>PhD Student · HCMUT</small></div>
  </div>
 </section>
+<section class="section" id="news">
+ <p class="eyebrow">WHAT'S HAPPENING</p>
+ <h2>SIN Lab news &amp; activities</h2>
+ <p class="muted">Field work, publications and events. Edit this list to add new items.</p>
+ <div class="chips" id="chips"><button class="on" data-f="all">All</button><button data-f="field">Field work</button><button data-f="paper">Publications</button><button data-f="event">Events</button></div>
+ <div class="news-list" id="news-list">
+  <article class="news-item wide" data-t="event"><img src="ace/ace-group.jpg" alt="SIN Lab – MUCE and ACE Geosynthetics in Taiwan" loading="lazy"><div><small>18 NOV 2026 · EVENT · TAICHUNG, TAIWAN</small><h3>SIN Lab – MUCE connects with ACE Geosynthetics in Taiwan</h3>
+<p>During a study trip connecting the SIN Lab – MUCE research group with universities and companies in Taiwan, the group leader, Dr. Phan Tran Thanh Truc, visited and worked with ACE Geosynthetics in Taichung City, Taiwan, one of Asia's leading manufacturers of geosynthetic materials. Dr. Truc was honoured to be received by the Vice President of ACE Geosynthetics to discuss directions for future cooperation.</p>
+<p>Both sides shared their strengths and agreed to work together on green-slope research and sustainable geotechnical solutions toward Net Zero. ACE will also support MUCE academic competitions in the coming period.</p>
+<p>A meaningful link between industry and university, opening practical opportunities for cooperation in research and the development of green technology.</p>
+<div class="tagrow"><span>#ACEGeosynthetics</span><span>#SINLabMUCE</span><span>#NetZero</span><span>#GreenSlope</span></div></div>
+<section class="gal">
+<a href="ace/ace-agenda.jpg" target="_blank" rel="noopener"><img src="ace/ace-agenda.jpg" alt="Seminar agenda" loading="lazy"></a>
+<a href="ace/ace-booklet.jpg" target="_blank" rel="noopener"><img src="ace/ace-booklet.jpg" alt="ACE project booklet" loading="lazy"></a>
+<a href="ace/ace-slide-hybrid-grs.jpg" target="_blank" rel="noopener"><img src="ace/ace-slide-hybrid-grs.jpg" alt="Hybrid GRS wall slide" loading="lazy"></a>
+<a href="ace/ace-slide-carbon.jpg" target="_blank" rel="noopener"><img src="ace/ace-slide-carbon.jpg" alt="Carbon emission comparison slide" loading="lazy"></a>
+<a href="ace/ace-wall-demo-3.jpg" target="_blank" rel="noopener"><img src="ace/ace-wall-demo-3.jpg" alt="Full-scale demonstration wall" loading="lazy"></a>
+<a href="ace/ace-wall-demo-4.jpg" target="_blank" rel="noopener"><img src="ace/ace-wall-demo-4.jpg" alt="Examining the reinforced wall section" loading="lazy"></a>
+<a href="ace/ace-ecopark-1.jpg" target="_blank" rel="noopener"><img src="ace/ace-ecopark-1.jpg" alt="Eco park green slope and channel" loading="lazy"></a>
+<a href="ace/ace-ecopark-2.jpg" target="_blank" rel="noopener"><img src="ace/ace-ecopark-2.jpg" alt="Eco park walkway" loading="lazy"></a>
+</section></article>
+  <article class="news-item" data-t="field"><img src="drone-field.jpg" alt="UAV field survey" loading="lazy"><div><small>2026 · FIELD WORK</small><h3>UAV terrain survey of terraced slopes</h3><p>SIN Lab members used a compact UAV to map terraced hillsides and assess erosion and slope conditions.</p></div></article>
+  <article class="news-item" data-t="field"><img src="survey-monitoring.jpg" alt="Settlement monitoring point" loading="lazy"><div><small>2026 · FIELD WORK</small><h3>Settlement monitoring and slope inspection</h3><p>Site inspection of road subsidence and a monitoring point on a slope in the Central Highlands.</p></div></article>
+  <article class="news-item" data-t="paper"><img src="geosynthetics-types.jpg" alt="Geosynthetics" loading="lazy"><div><small>FEB 2026 · PUBLICATION</small><h3>Recycled fishing-net fibre for cement-treated sand</h3><p>New article in the Journal of Science and Technology in Civil Engineering (HUCE), 20(1V), 110–119.</p></div></article>
+  <article class="news-item" data-t="paper"><img src="muce-after.jpg" alt="Slope stabilization" loading="lazy"><div><small>JUN 2025 · CONFERENCE</small><h3>Vetiver grass for erosion control and slope stabilization</h3><p>Review presented at ICBBG2025 (Bio-mediated and Bio-inspired Geotechnics).</p></div></article>
+  <article class="news-item" data-t="event"><img src="team-truc.jpg" alt="SIN Lab" loading="lazy"><div><small>2026 · LAB</small><h3>SIN Lab introduction 2026</h3><p>The lab presents its three research directions and team, with members from MUCE, UTRGV, DUT, HCMUT and industry.</p></div></article>
+ </div>
+</section>
 <section class="section shaded" id="collaboration"><p class="eyebrow">CONNECTING PEOPLE AND IDEAS</p><h2>International collaboration</h2><p class="muted">Building bridges between universities, researchers, and industry to encourage knowledge exchange, joint research, and technology transfer.</p><div class="cards"><article><i>01</i><h3>University partnerships</h3><p>Academic exchange, joint research, student mobility, and institutional cooperation.</p></article><article><i>02</i><h3>Industry engagement</h3><p>Connecting research expertise with practical engineering needs and technology providers.</p></article><article><i>03</i><h3>Research and training</h3><p>Collaborative projects, technical workshops, and capacity building.</p></article></div></section>
 <section class="section split" id="contact"><div><p class="eyebrow">LET'S CONNECT</p><h2>Research, teaching, and collaboration</h2><p>For academic exchange, research cooperation, or industry collaboration, please get in touch.</p></div><div class="contact"><small>EMAIL</small><b><a href="mailto:phantranthanhtruc@muce.edu.vn">phantranthanhtruc@muce.edu.vn</a></b><small>INSTITUTION</small><b>Mien Trung University of Civil Engineering</b><small>LOCATION</small><b>Da Nang, Vietnam</b><p><a href="https://www.researchgate.net/profile/Truc-Phan-14" target="_blank" rel="noopener">ResearchGate ↗</a>　<a href="https://orcid.org/0000-0001-6458-6192" target="_blank" rel="noopener">ORCID ↗</a>　<a href="https://www.linkedin.com/" target="_blank" rel="noopener">LinkedIn ↗</a></p></div></section>
 </main><footer>© <span id="year"></span> Dr. Truc (Steve) T. T. Phan <a href="#home">Back to top ↑</a></footer><script src="script.js"></script>
@@ -133,6 +287,14 @@ document.querySelectorAll('.pubs p').forEach(function(p){
   p.innerHTML = p.innerHTML.replace(/DOI:\s*(10\.[^\s<]+)/, function(m, d){
     return 'DOI: <a class="doi" href="https://doi.org/' + d + '" target="_blank" rel="noopener">https://doi.org/' + d + ' ↗</a>';
   });
+});
+</script>
+<script>
+document.getElementById('chips').addEventListener('click',function(e){
+ var b=e.target.closest('button');if(!b)return;
+ this.querySelectorAll('button').forEach(function(x){x.classList.toggle('on',x===b)});
+ var f=b.dataset.f;
+ document.querySelectorAll('#news-list .news-item').forEach(function(a){a.classList.toggle('hide',f!=='all'&&a.dataset.t!==f)});
 });
 </script>
 </body></html>
